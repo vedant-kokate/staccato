@@ -8,14 +8,14 @@ We compared four deep-learning models on the same data. The best one, a parallel
 
 ## Results
 
-| Model | Input | Test accuracy |
-| --- | --- | ---: |
-| Multilayer perceptron | 180 averaged audio features | 77% |
-| 1D-CNN | 180 averaged audio features | 86% |
-| 2D-CNN | 128-band mel-spectrogram | 83% |
-| **Parallel CNN + Transformer encoder** | **Mel-spectrogram** | **90%** |
+| Model | Input | Before augmentation | After augmentation | Gain |
+| --- | --- | ---: | ---: | ---: |
+| Multilayer perceptron | 180 averaged audio features | 71% | 77% | +6 |
+| 1D-CNN | 180 averaged audio features | 81% | 86% | +5 |
+| 2D-CNN | 128-band mel-spectrogram | 62% | 83% | +21 |
+| **Parallel CNN + Transformer encoder** | **Mel-spectrogram** | 68% | **90%** | **+22** |
 
-Adding background noise to the training data (see below) improved every model. The parallel CNN gained the most, 22 percentage points, and it also reached its best accuracy in 70% fewer epochs.
+Accuracy is test accuracy across seven emotions, and the gain is in percentage points. Adding background noise to the training data (see below) improved every model, most of all the two that learn from the full spectrogram. The parallel CNN gained 22 percentage points, and it also reached its best accuracy in 70% fewer epochs.
 
 ## How it works
 
