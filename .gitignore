@@ -27,3 +27,4 @@ recorded.wav
 # Notebooks and checkpoints
 .ipynb_checkpoints/
 datasets/
+.idea/
